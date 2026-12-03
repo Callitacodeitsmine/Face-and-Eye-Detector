@@ -1,4 +1,4 @@
-# Haar Face and Eye Detector
+# Face and Eye Detector
 
 A Python and **OpenCV** script that uses pre-trained Haar cascades (`haarcascade_frontalface_default.xml` and `haarcascade_eye.xml`) to detect frontal faces and eyes in live webcam video or a video file.
 
